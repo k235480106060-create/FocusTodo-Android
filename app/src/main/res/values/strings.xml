@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusTodo</string>
+    <string name="app_subtitle">Quản lý thời gian tập trung &amp; công việc hiệu quả</string>
+
+    <!-- Pomodoro -->
+    <string name="mode_focus">Tập trung (25:00)</string>
+    <string name="mode_break">Nghỉ ngơi (05:00)</string>
+    <string name="default_timer_focus">25:00</string>
+    <string name="btn_start">Bắt đầu</string>
+    <string name="btn_pause">Tạm dừng</string>
+    <string name="btn_resume">Tiếp tục</string>
+    <string name="btn_reset">Đặt lại</string>
+    <string name="sessions_today_format">Số phiên đã hoàn thành hôm nay: %d</string>
+    <string name="toast_focus_done">Tuyệt vời! Bạn đã hoàn thành 1 phiên tập trung.</string>
+    <string name="toast_break_done">Hết giờ nghỉ ngơi! Hãy sẵn sàng tập trung tiếp nhé.</string>
+
+    <!-- To-do List -->
+    <string name="todo_header_format">Việc cần làm (%1$d/%2$d xong)</string>
+    <string name="hint_task_input">Nhập tên công việc cần làm...</string>
+    <string name="btn_add">Thêm</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="msg_empty_input">Vui lòng nhập tên công việc trước khi thêm!</string>
+    <string name="empty_task_list">Chưa có công việc nào.\nHãy thêm việc đầu tiên ở phía trên!</string>
+</resources>
